@@ -3,6 +3,7 @@
   "name": "VRAM Monitor",
   "description": "NVIDIA VRAM usage as an animated progress bar in the DankBar, with a popout listing per-process VRAM and a button that sends SIGTERM to a user process (session processes excluded). Needs nvidia-smi.",
   "version": "1.5.1",
+  "requires_dms": ">=2.0.0",
   "author": "Rolle Laukkarinen",
   "icon": "developer_board",
   "type": "widget",
